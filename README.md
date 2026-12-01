@@ -41,7 +41,7 @@ The UI uses a split landscape layout optimized for Temi's screen, with bottom cl
 
 ### Left Pane (Camera Monitor & Telemetry)
 - **Top header:**
-  - **Temi Inspector** title and **Made by Alex Hernandez** credit.
+  - **Temi Inspector** title.
   - **SDK badge:** `TEMI PRO` (green) when the robot SDK is active, or `NO SDK` (amber) when running without the Temi service (e.g., on a test tablet).
   - **Camera badge:** `CAM OK` (green) when Camera2 is open and ready, or `CAM OFF` (amber).
   - **Recording badge:** `● REC MM:SS` (red), visible only while video recording is active.
