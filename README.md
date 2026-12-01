@@ -1,6 +1,6 @@
 # Temi Inspector — User Manual
 
-> **Made by Alex Hernandez**  
+
 > Android application for the **Temi** robot (`com.robotemi:sdk:1.139.0`) designed for visual inspection, photo dataset collection, and MP4 video recording with IMU telemetry, ambient light (Lux) sensing, live Temi waypoint discovery, and custom route execution.
 
 ![Temi Inspector main view](docs/images/modo_patrulla_waypoints.jpg)
